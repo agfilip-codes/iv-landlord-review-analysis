@@ -1,6 +1,6 @@
 # Isla Vista Landlord Review Analysis
 
-Independent research project (LOREL Lab, UCSB) analyzing property management reviews across Isla Vista to surface patterns in tenant complaints and sentiment that aren't visible from browsing individual reviews.
+Independent research project (as part of LOREL Lab, UCSB) analyzing property management reviews across Isla Vista to surface patterns in tenant complaints and sentiment that aren't visible from browsing individual reviews.
 
 ## Goal
 
