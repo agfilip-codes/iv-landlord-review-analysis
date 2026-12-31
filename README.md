@@ -13,7 +13,7 @@ Reviews of Isla Vista landlords are scattered across sites, which makes them slo
 ## Status
 In progress. Data collection is done: about 3,000 reviews across 35+ landlords, collected from Google, Yelp, RateMyLandlord and other sources.
 
-The notebook currently covers preliminary work on the first 1,000+ reviews. It shows computations and outputs only, with no conclusions yet.
+The notebook currently covers preliminary work on the first 1,000+ reviews. It shows computations and outputs only, with no conclusions yet (although the outputs are cool).
 
 ## What's here
 - `analysis.ipynb`: data loading, cleaning, sentiment classification (Naive Bayes and TF-IDF logistic regression) and word-association analysis
