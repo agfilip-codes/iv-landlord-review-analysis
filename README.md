@@ -1,35 +1,28 @@
 # Isla Vista Landlord Review Analysis
 
-Independent research project (as part of LOREL Lab, UCSB) analyzing property management reviews across Isla Vista to surface patterns in tenant complaints and sentiment that aren't visible from browsing individual reviews.
+Independent research project at UCSB's LOREL Lab, analyzing reviews of Isla Vista landlords and property managers.
 
 ## Goal
+Reviews of Isla Vista landlords are scattered across sites, which makes them slow to research and compare. This project aims to:
 
-Isla Vista has a small number of large property management companies, and prospective tenants often rely on scattered reviews across Google, Yelp, and RateMyLandlord to judge them. This project aims to:
-
-- Quantify how often specific complaint types (mold, deposits, maintenance response, communication, etc.) show up per landlord
-- Compare sentiment patterns across landlords using text classification
-- Identify time-based patterns in reviews, including unusual clustering of positive reviews that may suggest incentivized or coordinated posting
-- Surface the words and phrases most associated with positive vs. negative sentiment for each landlord
-- Eventually build a public-facing tool where prospective tenants can explore a landlord's review history and complaint breakdown before signing a lease
+- Put reviews in one place to save students time
+- Compare landlords to see which stand out for common or unusual themes
+- Look for review posting patterns that could suggest suspicious or fake reviews
+- Eventually build a website where students can explore landlord trends and get a general guide to renting in IV
 
 ## Status
+In progress. Data collection is done: about 3,000 reviews across 35+ landlords, collected from Google, Yelp, RateMyLandlord and other sources.
 
-In progress. Current dataset: 1,000+ reviews collected across Google, Yelp, RateMyLandlord, and other sources, with defined inclusion criteria.
-
-Preliminary modeling:
-- Trained per-landlord Naive Bayes classifiers and a full-dataset logistic regression (TF-IDF + SGDClassifier) to classify review sentiment
-- Extracted top predictive words per sentiment class per landlord (e.g., "mold," "rude," "deposit" trending negative; "helpful," "easy," "staff" trending positive)
+The notebook currently covers preliminary work on the first 1,000+ reviews. It shows computations and outputs only, with no conclusions yet.
 
 ## What's here
+- `analysis.ipynb`: data loading, cleaning, sentiment classification (Naive Bayes and TF-IDF logistic regression) and word-association analysis
 
-- `analysis.ipynb`: data loading, cleaning, per-landlord and full-dataset sentiment classification, and word-association analysis
-
-## Planned next steps
-
-- Complaint-category tagging (mold, deposits, maintenance, communication) to get more specific than just positive/negative
-- Time-series analysis of review clustering
-- Public web app for browsing landlord review summaries
+## Next steps
+- Run the analysis on the full dataset
+- Tag complaint categories (mold, deposits, maintenance, communication)
+- Analyze review timing
+- Build the public website
 
 ## Notes on data
-
-Reviewer usernames have been removed from published outputs to avoid publishing personal information tied to review text.#
+Reviewer usernames have been removed from published outputs to protect privacy.
